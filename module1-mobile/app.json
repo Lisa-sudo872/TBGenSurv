@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name":        "TBGenSurv",
+    "slug":        "tbgensurv",
+    "version":     "1.0.0",
+    "orientation": "portrait",
+    "icon":        "./assets/images/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor":    "#060E1A",
+    "splash": {
+      "image":           "./assets/images/splash.png",
+      "resizeMode":      "contain",
+      "backgroundColor": "#060E1A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet":     true,
+      "bundleIdentifier":   "ac.zw.uz.bibe.tbgensurv",
+      "infoPlist": {
+        "NSCameraUsageDescription":         "TBGenSurv uses the camera to scan sample QR codes.",
+        "NSLocationWhenInUseUsageDescription": "TBGenSurv captures your location when registering samples.",
+        "NSFaceIDUsageDescription":         "TBGenSurv uses biometrics for secure login."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#060E1A"
+      },
+      "package":    "ac.zw.uz.bibe.tbgensurv",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT",
+        "VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-camera",
+      "expo-location",
+      "expo-secure-store",
+      "expo-local-authentication"
+    ],
+    "extra": {
+      "eas": { "projectId": "your-eas-project-id" }
+    }
+  }
+}

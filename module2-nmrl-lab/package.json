@@ -1,0 +1,21 @@
+{
+  "name": "tbgensurv-module2-nmrl",
+  "version": "1.0.0",
+  "description": "TBGenSurv Module 2 — NMRL Laboratory Processing Interface",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "recharts": "^2.10.0",
+    "date-fns": "^3.3.1",
+    "uuid": "^9.0.0"
+  },
+  "browserslist": {
+    "production": [">0.2%", "not dead"],
+    "development": ["last 1 chrome version"]
+  }
+}
