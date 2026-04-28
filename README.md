@@ -2,7 +2,7 @@
 
 **Developer:** Lisa Rutendo Mhlanga  
 **Institution:** Department of Biomedical Informatics & Biomedical Engineering, University of Zimbabwe  
-**Supervisor:** Dr. T. Simbini | Dr. F.H. Amos
+**Supervisor:** Dr. T. Simbini | Dr. Zulu
 
 ## Overview
 TBGenSurv is a six-module integrated TB genomic surveillance platform combining whole-genome sequencing, machine learning resistance prediction, geospatial mapping, and clinical decision support — built for the Zimbabwe National Microbiology Reference Laboratory (NMRL) context.
@@ -28,4 +28,4 @@ npm start
 ## Related Work
 - HIV-1 Drug Resistance Prediction using ML (predecessor project)
 - NMRL Zimbabwe data request in progress
-- Target: MSc Bioinformatics — Stellenbosch University 2027
+  
