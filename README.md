@@ -29,3 +29,8 @@ npm start
 - HIV-1 Drug Resistance Prediction using ML (predecessor project)
 - NMRL Zimbabwe data request in progress
   
+## Live Demos
+- Module 2 NMRL Lab: https://tbgensurv-module2.vercel.app
+- Module 3 Pipeline:  https://tbgensurv-module3.vercel.app
+- Module 4 ML Engine: https://tbgensurv-module4.vercel.app
+- Module 5 Geospatial: https://tbgensurv-module5.vercel.app
